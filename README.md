@@ -17,18 +17,17 @@ Skills for Claude Code, picked by [Rufat Mirza](https://rufatmirza.com). You typ
 
 ## Install
 
-You need a Mac, [Claude Code](https://claude.com/claude-code) and [GitHub's command line tool](https://cli.github.com), signed in (`gh auth login`).
+You need a Mac and [Claude Code](https://claude.com/claude-code).
 
-1. Accept the GitHub invitation to this repo.
-2. Paste this in Terminal:
+1. Paste this in Terminal:
 
    ```bash
-   gh repo clone rufatmirza/claude-skills-pack ~/claude-skills-pack && ~/claude-skills-pack/install.sh
+   git clone https://github.com/rufatmirza/claude-skills-pack.git ~/claude-skills-pack && ~/claude-skills-pack/install.sh
    ```
 
-3. Start a new Claude Code session and type `/grill-me`.
+2. Start a new Claude Code session and type `/grill-me`.
 
-The installer never replaces a skill you already have.
+The installer never replaces a skill you already have. If your Mac asks to install the command line developer tools, say yes and paste the line again.
 
 **On Windows?** The installer, `/disk-cleaner`, `/imagine` and `/reel` are made for a Mac. Copy the other folders from `skills` into `.claude\skills` in your user folder.
 
@@ -56,3 +55,5 @@ The installer never replaces a skill you already have.
 - `grill-me`, `wait-what` and `two-desk-review` are adapted from [Matt Pocock's skills](https://github.com/mattpocock/skills) (MIT, see [THIRD_PARTY.md](THIRD_PARTY.md)).
 - The `replica-*` skills are by [Jake Schincariol](https://github.com/Jakeschincariol/replica-skill) (MIT). The installer downloads them from there.
 - `reel`, `disk-cleaner`, `security-audit` and [`imagine`](https://github.com/rufatmirza/imagine-skill) are by Rufat Mirza.
+
+Rufat's skills in this repo are free to use under the [MIT licence](LICENSE).
